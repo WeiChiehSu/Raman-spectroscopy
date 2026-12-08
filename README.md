@@ -1,6 +1,19 @@
 # Raman-spectroscopy
 
-We use quantum espresso 7.3.1 version to calculate material superconditivy.
+This repository contains tutorial-based calculations of Raman spectra and optical properties using Quantum ESPRESSO.
+
+## Contents
+
+- Non-resonant and resonant Raman calculations
+- Graphene and MoS₂ computational examples
+- Polarization-dependent Raman spectra
+- Dielectric response and optical properties
+- Joint density of states (JDOS)
+- MATLAB post-processing and visualization
+
+The compressed file `QE-raman.tar` contains computational input and output files, scripts, and result figures.
+
+This repository documents my practical learning experience in Raman spectroscopy and optical property calculations.
 
 After installing quantum espresso, we need to install oneapi to auxiliary operating software.
 
@@ -47,3 +60,15 @@ make pw pp ph
 cd QERaman/src
 
 make all
+
+# Acknowledgements and References
+
+This repository documents my personal learning and tutorial-based computational work.
+
+The theoretical background and computational examples are based in part on the lecture materials of Prof. Riichiro Saito and Dr. Nguyen Tuan Hung from the Quantum ESPRESSO Course for Solid-State Physics.
+
+Prof. Riichiro Saito has kindly granted permission to cite his lecture notes in my personal blog.
+
+All interpretations and possible errors in this repository are my own responsibility. This repository has not been reviewed or endorsed by the original authors.
+
+QERaman: https://github.com/nguyen-group/QERaman
